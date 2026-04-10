@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Srinidhi Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HOME -->
+
+<section id="home">
+
+<div class="home-container">
+
+<div class="hero">
+<h1>Hello I'm</h1>
+<h2>Srinidhi Gutha</h2>
+<p class="typing"></p>
+</div>
+
+<div id="canvas"></div>
+
+</div>
+
+<div class="center-buttons">
+<a href="https://www.linkedin.com/in/srinidhi-gutha-ba35b122a?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn">LinkedIn</a>
+<a href="https://github.com/guthasrinidhireddy" class="btn">GitHub</a>
+<a href="resume.pdf" class="btn resume-btn" target="_blank">View Resume</a>
+</div>
+
+<div class="home-social">
+<a href="https://instagram.com" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://facebook.com" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://t.me" target="_blank">
+<i class="fab fa-telegram"></i>
+</a>
+
+</div>
+
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h1>About Me</h1>
+
+<p>
+
+
+I am a B.Tech Computer Science student at SR University, currently working as an AI Intern at Mantrini Edtech Services.
+
+Alongside my internship, I am building strong foundations in Full-Stack Web Development and continuously improving my problem-solving skills through Data Structures and core computer science subjects.
+
+My technical interests include frontend development, backend logic design, and integrating intelligent systems into web applications. I am actively strengthening my skills in C programming, web technologies, and development workflows.
+
+My goal is to become a well-rounded Software Engineer capable of designing, building, and deploying scalable and user-focused applications.
+
+I am open to internships, collaborations, and learning opportunities in AI and Full-Stack Web Development.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h1>Skills</h1>
+
+<div class="skills-grid">
+<ul class="skills-list">
+<li>Java</li>
+<li>JavaScript Programming</li>
+<li>React Framework</li>
+<li>Node.js</li>
+<li>SQL</li>
+
+</ul>
+
+<ul class="skills-list">
+<li>C (Basics)</li>
+<li>PHP Programming</li>
+<li>Git Tools</li>
+<li>MongoDB</li>
+<li>Unity</li>
+</ul>
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+<h1>Experience</h1>
+
+<div class="cards">
+
+
+
+<div class="card">
+<h3>Mantrini Edtech</h3>
+<p>AI Intern</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h1>Projects</h1>
+
+<div class="cards">
+
+<div class="card project-trigger" data-project-target="smartIrrigationDetails" role="button" tabindex="0" aria-controls="smartIrrigationDetails" aria-expanded="false">
+<h3>Smart Irrigation System</h3>
+<p>Click to view project overview and repository</p>
+</div>
+
+<div class="card project-trigger" data-project-target="portfolioDetails" role="button" tabindex="0" aria-controls="portfolioDetails" aria-expanded="false">
+<h3>My Portfolio</h3>
+<p>Click to view project overview and repository</p>
+</div>
+
+<div class="card project-trigger" data-project-target="studyWithStrangersDetails" role="button" tabindex="0" aria-controls="studyWithStrangersDetails" aria-expanded="false">
+<h3>StudyWithStrangers</h3>
+<p>Click to view project overview and repository</p>
+</div>
+
+<div class="card project-trigger" id="gameDesignProject" data-project-target="gameProjectDetails" role="button" tabindex="0" aria-controls="gameProjectDetails" aria-expanded="false">
+<h3>Game Design Project</h3>
+<p>Click to view screenshots, details, and links</p>
+</div>
+
+</div>
+
+<div class="project-details" id="smartIrrigationDetails" hidden>
+<h2>Smart Irrigation System</h2>
+<p>
+An IoT-based smart irrigation system that automates water management by monitoring soil moisture and environmental conditions. The system triggers irrigation only when needed, reducing water waste and improving crop yield efficiency.
+</p>
+
+<h3>Project Links</h3>
+<div class="project-links">
+<a href="https://github.com/Sanjuch-2313/Smart-irrigation-System" target="_blank" rel="noopener noreferrer" class="btn">GitHub Repo</a>
+</div>
+
+</div>
+
+<div class="project-details" id="portfolioDetails" hidden>
+<h2>My Portfolio</h2>
+<p>
+A personal developer portfolio website built to showcase skills, projects, experience, and contact information. Designed with a clean dark theme, interactive animations, and a responsive layout using HTML, CSS, and JavaScript.
+</p>
+
+<h3>Project Links</h3>
+<div class="project-links">
+<a href="https://github.com/guthasrinidhireddy/Portfolio.git" target="_blank" rel="noopener noreferrer" class="btn">Portfolio Link</a>
+</div>
+
+</div>
+
+<div class="project-details" id="studyWithStrangersDetails" hidden>
+<h2>StudyWithStrangers</h2>
+<p>
+A collaborative online study platform that connects learners with strangers who share similar goals. Users can join study rooms, set goals, and track focus sessions together — making remote learning more interactive and motivating.
+</p>
+
+<h3>Project Links</h3>
+<div class="project-links">
+<a href="https://github.com/Sanjuch-2313/studywithstrangers" target="_blank" rel="noopener noreferrer" class="btn">GitHub Repo</a>
+</div>
+
+</div>
+
+<div class="project-details" id="gameProjectDetails" hidden>
+<h2>3D FPS Game — Game Design Project</h2>
+<p>
+A 3D first-person shooter prototype developed in Unity. The project demonstrates core game design principles — level layout, player physics, enemy AI, shooting mechanics, and HUD design — built as a complete playable prototype.
+</p>
+
+<h3>Game Screenshots</h3>
+<div class="screenshot-grid">
+<figure class="screenshot-item">
+<img src="images/game-1.jpg" alt="Game screenshot 1">
+<figcaption>Main Arena View</figcaption>
+</figure>
+<figure class="screenshot-item">
+<img src="images/game-2.jpg" alt="Game screenshot 2">
+<figcaption>Player HUD and Targeting</figcaption>
+</figure>
+<figure class="screenshot-item">
+<img src="images/game-3.jpg" alt="Game screenshot 3">
+<figcaption>Enemy Encounter Scene</figcaption>
+</figure>
+</div>
+
+<h3>Project Links</h3>
+<div class="project-links">
+<a href="images/document.pdf" target="_blank" rel="noopener noreferrer" class="btn">Document</a>
+<a href="https://github.com/mdshahid77777/3D-TANK-BUSTER-GAME-UNITY" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+<a href="" target="_blank" rel="noopener noreferrer" class="btn">YouTube Video</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h1>Contact</h1>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Srinidhi Gutha | Portfolio</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
